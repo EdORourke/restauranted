@@ -1,0 +1,42 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "restauranted/rd-menu-item",
+  "version": "0.1.0",
+  "title": "RD Menu Item",
+  "category": "widgets",
+  "description": "An item to be included in the RD Menu block",
+  "example": {},
+  "supports": {
+    "html": false,
+    "color": {
+      "text": true,
+      "background": false
+    },
+    "typography": {
+      "text": true,
+      "__experimentalFontFamily": true
+    }
+  },
+  "attributes": {
+    "itemTitle": {
+      "type": "string"
+    },
+    "itemDesc": {
+      "type": "string",
+      "default": ""
+    },
+    "itemPrice": {
+      "type": "string"
+    }
+  },
+  "textdomain": "restauranted",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScript": "file:./view.js",
+  "parent": [
+    "restauranted/rd-menu"
+  ]
+}

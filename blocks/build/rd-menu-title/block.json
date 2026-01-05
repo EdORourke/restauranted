@@ -1,0 +1,63 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "restauranted/rd-menu-title",
+  "version": "0.1.0",
+  "title": "RD Menu Main Title",
+  "category": "widgets",
+  "description": "Main Title for RD Menu",
+  "example": {},
+  "supports": {
+    "html": false,
+    "color": {
+      "text": true
+    },
+    "typography": {
+      "__experimentalFontFamily": true,
+      "fontSize": true,
+      "textAlign": true
+    }
+  },
+  "attributes": {
+    "titleText": {
+      "type": "string"
+    },
+    "paddingTop": {
+      "type": "number",
+      "default": 0
+    },
+    "paddingBottom": {
+      "type": "number",
+      "default": 0
+    },
+    "hasDivider": {
+      "type": "boolean",
+      "default": false
+    },
+    "dividerPosY": {
+      "type": "number",
+      "default": -10
+    },
+    "dividerWidth": {
+      "type": "number",
+      "default": 100
+    },
+    "dividerType": {
+      "type": "string",
+      "default": "hr-symbol"
+    },
+    "dividerOpacity": {
+      "type": "number",
+      "default": 99
+    }
+  },
+  "textdomain": "restauranted",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScript": "file:./view.js",
+  "parent": [
+    "restauranted/rd-menu"
+  ]
+}

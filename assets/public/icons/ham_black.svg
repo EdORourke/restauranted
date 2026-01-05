@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="289px"
+	 height="247px" viewBox="0 0 289 247" enable-background="new 0 0 289 247" xml:space="preserve">
+<g id="Layer_2">
+	<path d="M289,28.105C289,35.227,283.627,41,277,41H12C5.373,41,0,35.227,0,28.105v-15.21C0,5.773,5.373,0,12,0h265
+		c6.627,0,12,5.773,12,12.895V28.105z"/>
+</g>
+<g id="Layer_3">
+	<path d="M289,131.105c0,7.122-5.373,12.895-12,12.895H12c-6.627,0-12-5.773-12-12.895v-15.21C0,108.773,5.373,103,12,103h265
+		c6.627,0,12,5.773,12,12.895V131.105z"/>
+</g>
+<g id="Layer_5">
+	<path d="M289,234.105c0,7.121-5.373,12.895-12,12.895H12c-6.627,0-12-5.773-12-12.895v-15.211C0,211.773,5.373,206,12,206h265
+		c6.627,0,12,5.773,12,12.895V234.105z"/>
+</g>
+</svg>

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "restauranted/rd-menu",
+  "version": "0.1.0",
+  "title": "RD Menu",
+  "category": "widgets",
+  "description": "An RD Menu block",
+  "example": {},
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "hasBorder": {
+      "type": "boolean",
+      "default": false
+    },
+    "borderOpacity": {
+      "type": "number",
+      "default": 99
+    },
+    "borderColor": {
+      "type": "string",
+      "default": "#244855"
+    },
+    "borderRGBA": {
+      "type": "string",
+      "default": "rgba(36,72,85,0.99)"
+    },
+    "borderWidth": {
+      "type": "number",
+      "default": 1
+    },
+    "hasBoxShadow": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "textdomain": "restauranted",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScript": "file:./view.js"
+}

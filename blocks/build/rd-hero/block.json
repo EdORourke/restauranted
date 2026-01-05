@@ -1,0 +1,78 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "restauranted/rd-hero",
+  "version": "0.1.0",
+  "title": "Rd Hero",
+  "category": "widgets",
+  "description": "Hero block for Restauranted Theme.",
+  "example": {},
+  "supports": {
+    "html": false,
+    "color": {
+      "text": true,
+      "background": false
+    },
+    "typography": {
+      "text": true,
+      "__experimentalFontFamily": true
+    }
+  },
+  "attributes": {
+    "bkgdImg": {
+      "type": "string",
+      "default": "xxx"
+    },
+    "showTitle": {
+      "type": "boolean",
+      "default": true
+    },
+    "titleText": {
+      "type": "string",
+      "default": "Restauranted"
+    },
+    "titleSize": {
+      "type": "number",
+      "default": 5
+    },
+    "titleShadow": {
+      "type": "boolean",
+      "default": true
+    },
+    "showOverlay": {
+      "type": "boolean",
+      "default": true
+    },
+    "overlayOrientation": {
+      "type": "string",
+      "default": "otop"
+    },
+    "overlayOpacity": {
+      "type": "number",
+      "default": 79
+    },
+    "titleBkgdHeight": {
+      "type": "number"
+    },
+    "titlePosY": {
+      "type": "number",
+      "default": 5
+    },
+    "imageId": {
+      "type": "number"
+    },
+    "bkgdPosY": {
+      "type": "number",
+      "default": 0
+    },
+    "bkgdPosX": {
+      "type": "string"
+    }
+  },
+  "textdomain": "rd-hero",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScript": "file:./view.js"
+}

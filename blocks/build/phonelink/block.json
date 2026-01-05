@@ -1,0 +1,77 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "restauranted/phonelink",
+  "version": "0.1.0",
+  "title": "Phonelink",
+  "category": "widgets",
+  "icon": "smiley",
+  "description": "Create a simple, click-to-dial phone number link.",
+  "example": {},
+  "supports": {
+    "html": false,
+    "color": {
+      "background": true,
+      "text": true,
+      "link": true
+    },
+    "spacing": {
+      "padding": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "fontFamily": true
+    },
+    "background": {
+      "backgroundImage": true
+    }
+  },
+  "attributes": {
+    "showPhoneInput": {
+      "type": "boolean",
+      "default": true
+    },
+    "enteredNumber": {
+      "type": "string"
+    },
+    "displayNumber": {
+      "type": "string",
+      "default": ""
+    },
+    "showMobileIcon": {
+      "type": "boolean",
+      "default": false
+    },
+    "mobileWidth": {
+      "type": "number",
+      "default": 768
+    },
+    "style": {
+      "type": "object",
+      "default": {
+        "color": {
+          "background": "",
+          "text": "#fbe9d0"
+        },
+        "spacing": {
+          "padding": {
+            "top": "3px",
+            "right": "12px",
+            "bottom": "3px",
+            "left": "12px"
+          }
+        },
+        "typography": {
+          "fontSize": "18px"
+        }
+      }
+    }
+  },
+  "textdomain": "phonelink",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScript": "file:./view.js"
+}

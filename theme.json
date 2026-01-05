@@ -1,0 +1,213 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "custom": true,
+      "customGradient": true,
+      "link": true,
+      "palette": [
+        {
+          "color": "#244855",
+          "name": "Primary",
+          "slug": "primary"
+        },
+        {
+          "color": "#fbe9d0",
+          "name": "Secondary",
+          "slug": "secondary"
+        },
+
+        {
+          "color": "#e64833",
+          "name": "Tertiary",
+          "slug": "tertiary"
+        },
+        {
+          "color": "#874f41",
+          "name": "RD Brown",
+          "slug": "rdbrown"
+        },
+        {
+          "color": "#90aead",
+          "name": "RD Mist",
+          "slug": "rdmist"
+        },
+        {
+          "color": "#b69465",
+          "name": "RD Tan",
+          "slug": "rd-tan"
+        },
+        {
+          "color": "#08303e",
+          "name": "RD Deep",
+          "slug": "rd-deep"
+        }
+      ]
+    },
+    "typography": {
+      "customFontSize": true,
+      "defaultFontSizes": true,
+      "lineHeight": true,
+
+      "fontFamilies": [
+        {
+          "fontFamily": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif",
+          "name": "System Font",
+          "slug": "system-font"
+        },
+        {
+          "fontFamily": "\"Parisienne\", cursive",
+          "name": "Parisienne",
+          "slug": "parisienne"
+        },
+        {
+          "fontFamily": "\"Crimson Text\", serif",
+          "name": "Crimson Text",
+          "slug": "crimson-text"
+        },
+        {
+          "fontFamily": "\"EB Garamond\", serif",
+          "name": "EB Garamond",
+          "slug": "eb-garamond"
+        }
+      ],
+      "fontSizes": [
+        {
+          "name": "Small",
+          "size": "1rem",
+          "slug": "small"
+        },
+        {
+          "name": "Medium",
+          "size": "1.5rem",
+          "slug": "medium"
+        },
+        {
+          "name": "Large",
+          "size": "1.75rem",
+          "slug": "large"
+        },
+        {
+          "name": "Extra Large",
+          "size": "2rem",
+          "slug": "x-large"
+        }
+      ]
+    },
+    "spacing": {
+      "padding": true,
+      "margin": true,
+      "units": ["%", "px", "em", "rem", "vh", "vw"]
+    },
+
+    "layout": {
+      "contentSize": "1400px",
+      "wideSize": "1600px"
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#000000",
+      "text": "var(--wp--preset--color--secondary)"
+    },
+    "elements": {
+      "link": {
+        "color": {
+          "text": "var(--wp--preset-color--rdmist)"
+        }
+      }
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--eb-garamond)",
+      "fontSize": "1.2rem",
+      "lineHeight": "1.1"
+    },
+    "blocks": {
+      "core/navigation": {
+        "typography": {
+          "fontSize": "1.5rem",
+          "fontFamily": "var(--wp--custom--font-family--ed-garamond)"
+        },
+        "color": {
+          "text": "var(--wp--preset--color--secondary)"
+        }
+      },
+      "restauranted/rd-hero": {
+        "color": {
+          "text": "#fbe9d0"
+        },
+        "typography": {
+          "fontFamily": "Parisienne"
+        }
+      },
+
+      "restauranted/rd-menu-title": {
+        "color": {
+          "text": "var(--wp--preset--color--primary)"
+        },
+        "typography": {
+          "fontFamily": "Parisienne",
+          "fontSize": "2.5rem",
+          "fontWeight": "bold",
+          "textAlign": "center"
+        }
+      },
+
+      "restauranted/rd-menu-heading": {
+        "color": {
+          "text": "var(--wp--preset--color--primary)"
+        },
+        "typography": {
+          "fontFamily": "Parisienne",
+          "fontSize": "2.1rem",
+          "fontWeight": "bold"
+        }
+      },
+      "restauranted/rd-menu-item": {
+        "color": {
+          "text": "var(--wp--preset--color--primary)"
+        },
+
+        "typography": {
+          "fontFamily": "EB Garamond",
+          "fontSize": "1.3rem",
+          "fontWeight": "bold"
+        }
+      },
+      "restauranted/rd-menu-notes": {
+        "color": {
+          "text": "var(--wp--preset--color--primary)"
+        },
+
+        "typography": {
+          "fontFamily": "EB Garamond",
+          "fontSize": "1.2rem"
+        },
+        "border": {
+          "color": "var(--wp--preset--color--primary)",
+          "width": "1px"
+        }
+      }
+    }
+  },
+
+  "templateParts": [
+    {
+      "area": "header",
+      "name": "header"
+    },
+    {
+      "area": "footer",
+      "name": "footer"
+    }
+  ],
+  "customTemplates": [
+    {
+      "name": "blank",
+      "postTypes": ["page", "post"],
+      "title": "Blank"
+    }
+  ]
+}

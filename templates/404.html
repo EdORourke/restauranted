@@ -1,0 +1,32 @@
+<!-- wp:template-part {"slug":"header","theme":"restauranted","tagName":"header","area":"header","className":"rd-header"} /-->
+
+<!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group rd-page-container">
+  <div class="not-found">
+    <h1>404</h1>
+    <h5>Page Not Found</h5>
+
+    <!-- wp:buttons {"style":{"spacing":{"padding":{"right":"var:preset|spacing|40","left":"var:preset|spacing|40"}}},"layout":{"type":"flex","justifyContent":"center"}} -->
+    <div
+      class="wp-block-buttons"
+      style="
+        padding-right: var(--wp--preset--spacing--40);
+        padding-left: var(--wp--preset--spacing--40);
+      "
+    >
+      <!-- wp:button -->
+      <div class="wp-block-button btn-404">
+        <a
+          class="wp-block-button__link wp-element-button"
+          onclick="history.back()"
+          >Back</a
+        >
+      </div>
+      <!-- /wp:button -->
+    </div>
+    <!-- /wp:buttons -->
+  </div>
+</div>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","theme":"restauranted"} /-->

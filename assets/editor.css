@@ -1,0 +1,29 @@
+body {
+  background-color: #555555;
+}
+
+.cbc {
+  padding: 18px 12px;
+  border: 3px solid #cccccc;
+  background-color: #cfcfcf;
+}
+.cb {
+  padding: 10px;
+}
+.cbh {
+  display: flex;
+  gap: 8px;
+}
+.cbv {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.cbc > span {
+  font-size: 9px !important;
+  line-height: 1.05 !important;
+  color: #444444 !important;
+}
+.react-colorful {
+  width: 185px !important;
+}

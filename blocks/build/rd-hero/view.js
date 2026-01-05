@@ -1,0 +1,1 @@
+(()=>{const n=document.getElementById("hero-title-text");if(n){const e=parseInt(n.getAttribute("data-size"));let i,d;function t(){window.innerWidth<1200&&(d=50),window.innerWidth<992&&(d=60),window.innerWidth<768&&(d=65),window.innerWidth<576&&(d=75),window.innerWidth<400&&(d=e<4?200:85),i=e/100*d+e,n.style.fontSize=i+"vw"}window.addEventListener("resize",t),t()}})();

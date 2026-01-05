@@ -1,0 +1,65 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "restauranted/rd-menu-columns",
+  "version": "0.1.0",
+  "title": "RD Menu Columns",
+  "category": "design",
+  "description": "An RD Menu column",
+  "example": {},
+  "supports": {
+    "align": [
+      "wide",
+      "full"
+    ],
+    "anchor": true,
+    "html": false,
+    "color": {
+      "gradients": true,
+      "link": true,
+      "__experimentalDefaultControls": {
+        "background": true,
+        "text": true
+      }
+    },
+    "spacing": {
+      "blockGap": true,
+      "margin": [
+        "top",
+        "bottom"
+      ],
+      "padding": true,
+      "__experimentalDefaultControls": {
+        "padding": false,
+        "blockGap": false
+      }
+    },
+    "__experimentalLayout": {
+      "allowSwitching": false,
+      "allowInheriting": false,
+      "default": {
+        "type": "flex",
+        "flexWrap": "nowrap"
+      }
+    }
+  },
+  "attributes": {
+    "verticalAlignment": {
+      "type": "string"
+    },
+    "isStackedOnMobile": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "providesContext": {
+    "restauranted/rd-menu-column/verticalAlignment": "verticalAlignment"
+  },
+  "textdomain": "restauranted",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "parent": [
+    "restauranted/rd-menu"
+  ]
+}

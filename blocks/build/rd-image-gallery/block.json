@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "restauranted/rd-image-gallery",
+  "version": "0.1.0",
+  "title": "Rd Image Gallery",
+  "category": "widgets",
+  "description": "Image gallery for Restauranted Theme.",
+  "example": {},
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "blockWidth": {
+      "type": "number"
+    }
+  },
+  "textdomain": "restauranted",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScript": "file:./view.js"
+}
